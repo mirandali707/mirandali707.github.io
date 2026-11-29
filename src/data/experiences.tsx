@@ -43,9 +43,11 @@ export const experiences: ExperienceType[] = [
     },
     {
         dates: 'March 2020 - June 2025',
-        org: <a href="https://codeinplace.stanford.edu/">Code in Place</a>,
+        org: <a href="https://juliettewoodrow.github.io/pdfs/codeinplace2023.pdf">Code in Place</a>,
         role: 'Course Admin, Director of Head TAs, Developer, and more...',
-        description: "Code in Place is a free, human-centered offering of the first half of CS106A, Stanford's intro Python course, which has served around 30k students worldwide. Please 'See more', as I've done a lot of work for this course!",
+        description: <>
+            <a href="https://codeinplace.stanford.edu/">Code in Place</a> is a free, human-centered offering of the first half of CS106A, Stanford's intro Python course, which has served around 30k students worldwide
+        </>,
         moreInfo: <CIPContent/>
     },
     {   dates: 'January - June 2024',
