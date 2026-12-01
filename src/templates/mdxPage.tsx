@@ -43,7 +43,7 @@ const MdxPage = ({ data, children }) => {
     return (
         <ConfigProvider theme={mirandaConfig}>
             <Layout className="layout" style={{ backgroundColor: '#FFFCFA' }}>
-                <Content style={{ width: '75%', margin: 'auto', paddingTop: '2rem' }}>
+                <Content className="page-content">
                     <Breadcrumb
                         items={[
                             {

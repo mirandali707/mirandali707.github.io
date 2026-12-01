@@ -6,9 +6,16 @@ import { Card } from 'antd';
 // ratio, so this also caps how wide it ends up being.
 export const MAX_IMAGE_HEIGHT = 180;
 
+// Below this width the image stacks on top of the text instead of beside it.
+const STACK_BREAKPOINT = 576;
+
 const Row = styled.div`
   display: flex;
   justify-content: space-between;
+
+  @media (max-width: ${STACK_BREAKPOINT}px) {
+    flex-direction: column;
+  }
 `;
 
 // The image is shown whole — no cropping, no stretching. Capping the Gatsby
@@ -45,6 +52,12 @@ const ImagePane = styled.div<{ $maxImageHeight: number }>`
   img {
     object-fit: contain; /* Show the whole image rather than filling the box */
   }
+
+  @media (max-width: ${STACK_BREAKPOINT}px) {
+    align-self: center;
+    max-width: 100%;
+    padding-top: 16px;
+  }
 `;
 
 const Body = styled.div`
@@ -56,6 +69,11 @@ const Body = styled.div`
   padding: 24px;
   flex: 1;
   min-width: 0;
+  overflow-wrap: anywhere;
+
+  @media (max-width: ${STACK_BREAKPOINT}px) {
+    padding: 16px;
+  }
 `;
 
 const HorizontalCard = ({ image, children, maxImageHeight = MAX_IMAGE_HEIGHT }: {

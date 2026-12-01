@@ -13,7 +13,7 @@ const PublicationCard = ({ key, publication }: { key: any, publication: Publicat
                     <FileTextOutlined style={{marginLeft: '0.5rem'}}/>
                 </a>}
             </Text>
-            <Paragraph>
+            <Paragraph style={{ marginBottom: 0 }}>
                 {publication.authors.join(", ")}
                 <br/>
                 <Text italic>{publication.conference}</Text>

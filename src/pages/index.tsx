@@ -24,7 +24,7 @@ const Home = () => {
         theme={mirandaConfig}
       >
       <Layout className="layout" style={{backgroundColor:'#FFFCFA'}}>
-      <Content style={{width:'75%', margin: 'auto', paddingTop: '2rem'}}>
+      <Content className="page-content">
         <Suspense fallback={<Loading />}>
           <IntroHeader />
           <Divider dashed />
@@ -54,8 +54,8 @@ const Home = () => {
 
 const IntroHeader = () => {
   return (
-  <Row gutter={24} justify="space-around" align="middle">
-      <Col span={16}>
+  <Row gutter={[24, 16]} justify="space-around" align="middle">
+      <Col xs={{ span: 24, order: 2 }} md={{ span: 16, order: 1 }}>
           <Title>Miranda Li</Title>
           <Paragraph>
             I'm a second-year Master's student at the MIT Media Lab, in the <Link href='https://www.media.mit.edu/groups/personal-robots/overview/'>Personal Robots Group</Link>.
@@ -77,7 +77,7 @@ const IntroHeader = () => {
           <Link href='https://github.com/mirandali707'>Github</Link>
           </Paragraph>
       </Col>
-      <Col span={8}>
+      <Col xs={{ span: 24, order: 1 }} md={{ span: 8, order: 2 }} style={{ display: 'flex', justifyContent: 'center' }}>
           <StaticImage
               src="../images/miranda-headshot.jpg"
               alt="Headshot of Miranda Li."
@@ -95,18 +95,14 @@ const IntroHeader = () => {
 const Research = () => {
   return <>
     <Title id="research" level={3}>Research</Title>
-    <Row>
-      <PublicationsList/>
-    </Row>
+    <PublicationsList/>
   </>
 }
 
 const Projects= () => {
   return <>
     <Title id="projects" level={3}>Projects</Title>
-    <Row>
-      <ProjectsList/>
-    </Row>
+    <ProjectsList/>
   </>
 }
 

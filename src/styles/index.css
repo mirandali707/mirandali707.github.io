@@ -19,3 +19,39 @@ body,
     display: flex;
     flex-flow: row wrap;
 }
+/* Shared page content column. Narrow centered column on desktop,
+   near full-width on phones. */
+.page-content {
+    width: 75%;
+    margin: auto;
+    padding-top: 2rem;
+}
+
+/* Embedded videos scale down instead of overflowing the screen. */
+.page-content iframe {
+    display: block;
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin: 1rem 0;
+}
+
+.artworks-list {
+    justify-content: center;
+}
+
+@media (max-width: 768px) {
+    .page-content {
+        width: auto;
+        padding: 1.25rem 1rem 0;
+    }
+
+    .ant-layout-footer {
+        padding: 16px !important;
+    }
+
+    .page-content .ant-card .ant-card-body {
+        padding: 16px;
+    }
+}
