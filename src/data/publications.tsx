@@ -25,6 +25,6 @@ export const publications = [
         "authors": ["Miranda Li", "Tzu-Sheng Kuo", "Mcardle Hankin", "Andrew Ying", "Cathy Wang"],
         "conference": "HCOMP 2020 Work-in-Progress",
         "award": "Best Work-in-Progress Award",
-        "url": "https://www.humancomputation.com/2020/assets/2020/wip_demos/HCOMP_2020_paper_80.pdf"
+        "url": "HCOMP_2020_paper_80.pdf"
     }
 ]
